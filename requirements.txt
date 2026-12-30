@@ -1,0 +1,3 @@
+# Libraries needed to run air_canvas.py (use Python 3.12)
+mediapipe==0.10.21
+numpy

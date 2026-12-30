@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments (never upload these)
+venv/
+venv312/
+.venv/
+
+# Build output (the .exe goes on the GitHub Releases page instead)
+build/
+dist/
+*.spec
+
+# Files created while using the app
+drawing_*.png
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
