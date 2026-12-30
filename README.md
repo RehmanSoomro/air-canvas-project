@@ -7,7 +7,7 @@ Draw digits in the air with your finger in front of a camera, and a neural netwo
 
 Artificial Intelligence, Fall 2026, Institute of Business Management (CCSIS)
 
-**Team:** Abdul Rehman Soomro and Raza Hassan
+**Team:** Abdul Rehman Soomro (20241-36761) and Raza Hassan (20241-36861)
 
 ---
 
